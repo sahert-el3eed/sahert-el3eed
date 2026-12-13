@@ -1,5 +1,5 @@
 /* Sahert El3eed - keeps the whole app on the phone after the first load */
-const CACHE = 'sahert-el3eed-v3';
+const CACHE = 'sahert-el3eed-v4';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon-180.png'];
 
 self.addEventListener('install', function (e) {
